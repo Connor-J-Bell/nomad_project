@@ -1,0 +1,11 @@
+# Logs and outputs
+logs/
+*.log
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.egg-info
+
+# Environment
+.env

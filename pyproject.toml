@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nomad_project"
+version = "3.0.1"
+description = "Quality control and analysis tools for the NoMAD study"
+authors = [
+    { name="Connor Bell", email="connor.bell3@umassmed.edu" }
+]
+license = "MIT"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+log_cli = true
+log_cli_level = "DEBUG"
+
+[project.optional-dependencies]
+dev = ["black", "pytest", "ipython"]
